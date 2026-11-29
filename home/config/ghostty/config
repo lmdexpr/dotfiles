@@ -19,8 +19,8 @@ keybind = alt+super+l=resize_split:right,30
 
 keybind = ctrl+,>n=new_tab
 keybind = ctrl+,>x=close_tab
-keybind = ctrl+b=previous_tab
-keybind = ctrl+n=next_tab
+keybind = ctrl+h=previous_tab
+keybind = ctrl+l=next_tab
 
 keybind = performable:ctrl+c=copy_to_clipboard
 keybind = performable:ctrl+v=paste_from_clipboard
