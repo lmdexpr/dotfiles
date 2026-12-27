@@ -23,11 +23,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795740915,
-        "narHash": "sha256-f8x8U5LfbbhKueBledNBJ3YO0p4kpmvn2qzvdUT3tN8=",
+        "lastModified": 1798414378,
+        "narHash": "sha256-U/mrfQPDG9NC8pGNTGJBElXvml7oWuheweOI4RFF9iE=",
         "ref": "refs/heads/main",
-        "rev": "a111d0e152df2369e18e8ea0eca0501644d74d50",
-        "revCount": 88,
+        "rev": "1d949c5ea8b71461c65c8030acea67907e0f0243",
+        "revCount": 91,
         "type": "git",
         "url": "ssh://git@git.lmdex.pro/lmdexpr/harness"
       },
