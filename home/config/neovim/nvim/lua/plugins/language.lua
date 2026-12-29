@@ -22,6 +22,13 @@ return {
       vim.g.coqtail_build_system = 'coqproject'
     end,
   },
+  {
+    'Julian/lean.nvim',
+    event = { 'BufReadPre *.lean', 'BufNewFile *.lean' },
+    init = function()
+      vim.g.lean_config = { mappings = true }
+    end,
+  },
 
   {
     "stevearc/conform.nvim",
